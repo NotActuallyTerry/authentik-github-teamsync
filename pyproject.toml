@@ -1,0 +1,9 @@
+[project]
+name = "authentik-github-team-sync"
+version = "0.1.0"
+description = "Synchronises Authentik group membership to a GitHub organisation's teams"
+requires-python = ">=3.13"
+dependencies = [
+    "authentik-client==2025.8.4",
+    "github3-py==4.0.1",
+]
